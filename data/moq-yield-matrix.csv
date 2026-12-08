@@ -1,0 +1,5 @@
+batch_kg_per_scent,density_g_per_ml,filling_loss_pct,bottles_100ml,bottles_50ml,bottles_30ml,bottles_15ml,units_10ml,vials_2ml,typical_packaging_route
+30,0.85,3,342,684,1141,2282,3423,17117,Stock glass / PET + custom logo & folding/rigid box (25-35 business days)
+50,0.85,3,570,1141,1901,3803,5705,28529,Stock glass + custom coating/cap & rigid box (25-35 business days)
+100,0.85,3,1141,2282,3803,7607,11411,57058,Custom finish glass + multi-size retail & travel set (30-40 business days)
+150,0.85,3,1711,3423,5705,11411,17117,85588,Mid-scale repeat production or custom bottle mold program (35-60 business days)

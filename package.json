@@ -1,0 +1,28 @@
+{
+  "name": "@fravanta/perfume-30kg-moq-yield-calculator",
+  "version": "1.0.0",
+  "description": "Open-source B2B perfume manufacturing formula library and JSON/CSV yield matrices converting a 30 kg per-scent liquid MOQ into bottle counts, split-size plans, and landed cost layers.",
+  "type": "module",
+  "main": "./src/calculator.mjs",
+  "exports": {
+    ".": "./src/calculator.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/calculator.test.mjs"
+  },
+  "keywords": [
+    "perfume-moq",
+    "30kg-moq",
+    "private-label-perfume",
+    "fragrance-manufacturing",
+    "perfume-yield-calculator",
+    "un1266",
+    "fravanta"
+  ],
+  "homepage": "https://fravanta.com/resources/perfume-project-calculator/",
+  "author": "Fravanta (Guangzhou Baihushan Hehuang Pharmaceutical Co., Ltd.)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

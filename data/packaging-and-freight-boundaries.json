@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "publisher": {
+    "brand": "Fravanta",
+    "website": "https://fravanta.com/",
+    "legalEntity": "Guangzhou Baihushan Hehuang Pharmaceutical Co., Ltd.",
+    "unifiedSocialCreditCode": "91440101MA5CKWBDXN",
+    "factoryAddress": "Jinhe Yunchuang Industrial Park, No. 9 Xianke 1st Road, Huadong Town, Huadu District, Guangzhou, Guangdong, China",
+    "contactEmail": "hello@fravanta.com"
+  },
+  "packagingRoutes": [
+    {
+      "routeId": "stock-glass-custom-brand",
+      "label": "Stock thick-base glass or PET + custom logo & folding/rigid box",
+      "typicalUnitMoq": "340-680+ bottles (matches 30 kg per-scent liquid MOQ)",
+      "indicativeLeadTimeBusinessDays": "25-35",
+      "glassMoldTooling": "$0 (stock vessel; print plates/dies and box minimums quoted per artwork)",
+      "guideUrl": "https://fravanta.com/packaging/"
+    },
+    {
+      "routeId": "decorated-stock-rigid-box",
+      "label": "Stock glass + custom spray coating/cap + rigid presentation box",
+      "typicalUnitMoq": "1,000-3,000+ units",
+      "indicativeLeadTimeBusinessDays": "30-45",
+      "glassMoldTooling": "$0 glass mold fee; component coating and rigid-box tooling itemized separately",
+      "guideUrl": "https://fravanta.com/resources/perfume-packaging-specification/"
+    },
+    {
+      "routeId": "bespoke-glass-mold",
+      "label": "Bespoke private glass bottle mold",
+      "typicalUnitMoq": "5,000-10,000+ units",
+      "indicativeLeadTimeBusinessDays": "45-60",
+      "glassMoldTooling": "One-time custom mold tooling separated cleanly from recurring unit BOM",
+      "guideUrl": "https://fravanta.com/packaging/"
+    }
+  ],
+  "shippingBoundaries": {
+    "alcoholPerfumeClassification": "UN1266 Class 3 Flammable Liquids",
+    "requiredFactoryExportDocs": [
+      "Batch Certificate of Analysis (COA)",
+      "16-section GHS Safety Data Sheet (SDS/MSDS)",
+      "IFRA 52nd conformity certificate",
+      "EU 82 fragrance allergen breakdown (Reg. (EU) 2023/1545)",
+      "UN-certified 4G outer carton & 48h leak check support"
+    ],
+    "logisticsOptions": [
+      "Door-to-door air/sea dangerous-goods routing (US, EU, UK, GCC, LatAm, Africa)",
+      "Local delivery to buyer's Guangzhou or Yiwu freight consolidator"
+    ],
+    "nonUn1266SimplifiedAirFormats": [
+      "Oil-based perfume / concentrated attar (verified non-flammable by SDS)",
+      "Alcohol-free water-based perfume",
+      "Wax/butter-based solid perfume"
+    ],
+    "guideUrl": "https://fravanta.com/manufacturing/shipping/"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0.0",
+  "interactiveCalculatorUrl": "https://fravanta.com/resources/perfume-project-calculator/",
+  "publisher": {
+    "brand": "Fravanta",
+    "website": "https://fravanta.com/",
+    "legalEntity": "Guangzhou Baihushan Hehuang Pharmaceutical Co., Ltd.",
+    "unifiedSocialCreditCode": "91440101MA5CKWBDXN",
+    "factoryAddress": "Jinhe Yunchuang Industrial Park, No. 9 Xianke 1st Road, Huadong Town, Huadu District, Guangzhou, Guangdong, China",
+    "contactEmail": "hello@fravanta.com"
+  },
+  "assumptions": {
+    "formula": "floor((massKg * 1000 * (1 - lossPercent / 100)) / (fillMl * densityGPerMl) + 1e-9)",
+    "defaultEdpDensityGPerMl": 0.85,
+    "defaultFillingLossPercent": 3,
+    "perScentLiquidMoqKg": 30
+  },
+  "matrix": [
+    {
+      "batchKgPerScent": 30,
+      "densityGPerMl": 0.85,
+      "fillingLossPercent": 3,
+      "yields": {
+        "ml100": 342,
+        "ml50": 684,
+        "ml30": 1141,
+        "ml15": 2282,
+        "ml10": 3423,
+        "ml2": 17117
+      },
+      "typicalPackagingRoute": "Stock glass / PET + custom logo & folding/rigid box (25-35 business days)"
+    },
+    {
+      "batchKgPerScent": 50,
+      "densityGPerMl": 0.85,
+      "fillingLossPercent": 3,
+      "yields": {
+        "ml100": 570,
+        "ml50": 1141,
+        "ml30": 1901,
+        "ml15": 3803,
+        "ml10": 5705,
+        "ml2": 28529
+      },
+      "typicalPackagingRoute": "Stock glass + custom coating/cap & rigid box (25-35 business days)"
+    },
+    {
+      "batchKgPerScent": 100,
+      "densityGPerMl": 0.85,
+      "fillingLossPercent": 3,
+      "yields": {
+        "ml100": 1141,
+        "ml50": 2282,
+        "ml30": 3803,
+        "ml15": 7607,
+        "ml10": 11411,
+        "ml2": 57058
+      },
+      "typicalPackagingRoute": "Custom finish glass + multi-size retail & travel set (30-40 business days)"
+    },
+    {
+      "batchKgPerScent": 150,
+      "densityGPerMl": 0.85,
+      "fillingLossPercent": 3,
+      "yields": {
+        "ml100": 1711,
+        "ml50": 3423,
+        "ml30": 5705,
+        "ml15": 11411,
+        "ml10": 17117,
+        "ml2": 85588
+      },
+      "typicalPackagingRoute": "Mid-scale repeat production or custom bottle mold program (35-60 business days)"
+    }
+  ],
+  "splitCoFillExamples": {
+    "hero500x50mlPlus10ml": {
+      "tankKg": 30,
+      "primaryMassKg": 21.90721649484536,
+      "remainingMassKg": 8.092783505154639,
+      "secondaryFillMl": 10,
+      "secondaryUnits": 923,
+      "exceedsTank": false
+    },
+    "hero500x50mlPlus2ml": {
+      "tankKg": 30,
+      "primaryMassKg": 21.90721649484536,
+      "remainingMassKg": 8.092783505154639,
+      "secondaryFillMl": 2,
+      "secondaryUnits": 4617,
+      "exceedsTank": false
+    },
+    "hero300x100mlPlus10ml": {
+      "tankKg": 30,
+      "primaryMassKg": 26.288659793814432,
+      "remainingMassKg": 3.711340206185568,
+      "secondaryFillMl": 10,
+      "secondaryUnits": 423,
+      "exceedsTank": false
+    }
+  }
+}
