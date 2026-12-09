@@ -97,6 +97,19 @@ print({size: bottle_yield(30, size) for size in (100, 50, 30, 10)})
 
 ---
 
+## Multilingual Interactive Calculators & OEM Guides (6 Languages)
+
+| Language | 30 kg MOQ & Cost Calculator | Manufacturing Cost Guide | UN1266 Shipping Guide | Private Label OEM Hub |
+| --- | --- | --- | --- | --- |
+| **English (`en`)** | [Perfume Project Calculator](https://fravanta.com/resources/perfume-project-calculator/) | [Cost Breakdown](https://fravanta.com/resources/perfume-manufacturing-cost/) | [UN1266 Shipping](https://fravanta.com/manufacturing/shipping/) | [Private Label Perfume](https://fravanta.com/private-label-perfume/) |
+| **Deutsch (`de`)** | [30-kg-MOQ-Rechner](https://fravanta.com/de/resources/perfume-project-calculator/) | [Herstellungskosten](https://fravanta.com/de/resources/perfume-manufacturing-cost/) | [UN1266 Versand](https://fravanta.com/de/manufacturing/shipping/) | [Private Label Parfüm](https://fravanta.com/de/private-label-perfume/) |
+| **Français (`fr`)** | [Calculateur MOQ 30 kg](https://fravanta.com/fr/resources/perfume-project-calculator/) | [Coût de Fabrication](https://fravanta.com/fr/resources/perfume-manufacturing-cost/) | [Expédition UN1266](https://fravanta.com/fr/manufacturing/shipping/) | [Parfum Marque Blanche](https://fravanta.com/fr/private-label-perfume/) |
+| **Español (`es`)** | [Calculadora MOQ 30 kg](https://fravanta.com/es/resources/perfume-project-calculator/) | [Costos de Fabricación](https://fravanta.com/es/resources/perfume-manufacturing-cost/) | [Envío UN1266](https://fravanta.com/es/manufacturing/shipping/) | [Perfumes Marca Blanca](https://fravanta.com/es/private-label-perfume/) |
+| **Português (`pt`)** | [Calculadora MOQ 30 kg](https://fravanta.com/pt/resources/perfume-project-calculator/) | [Custo de Fabricação](https://fravanta.com/pt/resources/perfume-manufacturing-cost/) | [Envio UN1266](https://fravanta.com/pt/manufacturing/shipping/) | [Perfume Private Label](https://fravanta.com/pt/private-label-perfume/) |
+| **العربية (`ar`)** | [حاسبة 30 كغ للعطور](https://fravanta.com/ar/resources/perfume-project-calculator/) | [تكلفة تصنيع العطور](https://fravanta.com/ar/resources/perfume-manufacturing-cost/) | [شحن عطور UN1266](https://fravanta.com/ar/manufacturing/shipping/) | [تصنيع عطور بعلامة خاصة](https://fravanta.com/ar/private-label-perfume/) |
+
+---
+
 ## Scope & Planning Disclaimer
 
 All yield conversions and packaging lead-time ranges are operational planning references. Final batch yield, component minimums, and UN1266 Class 3 air/sea freight routing depend on the signed-off fragrance density, selected glass/pump supplier minimums, and destination compliance scope (EU 82 / IFRA 52nd / US FDA MoCRA / GCC).
